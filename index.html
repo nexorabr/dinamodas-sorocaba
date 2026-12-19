@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Dina Modas | Roupas feminina, masculina e plus size em Sorocaba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Rose:wght@400;700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--vin:#1d0c12;--verm:#e2321f;--mag:#d4217f;--fita:#f3dfa8;--creme:#fbf3e4;--m:22px}
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+body{font-family:'Mulish',sans-serif;background:var(--creme);color:var(--vin);padding-bottom:84px;line-height:1.5}
+h1,h2,h3,.rr{font-family:'Red Rose',serif;font-weight:700}
+.wrap{padding:64px var(--m);max-width:1180px;margin:0 auto}
+.btn{display:inline-block;background:var(--fita);color:var(--vin);font-weight:800;padding:15px 22px;text-decoration:none;border-radius:4px;font-size:16px}
+.btn.mag{background:var(--mag);color:#fff}
+/* topo */
+.top{background:var(--vin);color:var(--creme)}
+.top .wrap{padding-top:0;padding-bottom:48px}
+.top .ph{margin:0 calc(var(--m)*-1)}
+.top .ph img{width:100%;aspect-ratio:4/3.6;object-fit:cover;object-position:50% 40%}
+.brand{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.brand span{color:var(--fita)}
+.fita{display:flex;align-items:flex-end;gap:clamp(8px,2.4vw,22px);margin:34px 0 8px;padding-bottom:10px;border-bottom:4px solid var(--fita);background:repeating-linear-gradient(90deg,var(--fita) 0 2px,transparent 2px 14px) bottom/100% 14px no-repeat;padding-bottom:22px}
+.fita b{font-family:'Red Rose',serif;line-height:.9;color:var(--creme);font-weight:700}
+.fita b:nth-child(1){font-size:clamp(22px,6vw,40px)}
+.fita b:nth-child(2){font-size:clamp(30px,8vw,56px)}
+.fita b:nth-child(3){font-size:clamp(42px,11vw,80px)}
+.fita b:nth-child(4){font-size:clamp(58px,15vw,110px);color:var(--verm)}
+.fita b:nth-child(5){font-size:clamp(70px,19vw,150px);color:var(--mag)}
+.top h1{font-size:clamp(30px,8vw,56px);line-height:1.05;margin:22px 0 14px}
+.top p{max-width:34ch;opacity:.88;margin-bottom:24px;font-size:17px}
+.nota{display:block;margin-top:16px;font-size:14px;color:var(--fita)}
+/* vitrine */
+.tag{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--mag);margin-bottom:10px}
+h2{font-size:clamp(28px,6.5vw,44px);line-height:1.08;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{min-width:0;background:#fff;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(29,12,18,.12)}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.card .t{padding:12px 12px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:17px;line-height:1.15}
+.card a{margin-top:auto;font-weight:800;font-size:14px;color:#fff;background:var(--vin);text-decoration:none;padding:11px 10px;text-align:center;border-radius:4px}
+.card:nth-child(2n) a{background:var(--mag)}
+.card.larga{grid-column:1/-1}
+.card.larga img{aspect-ratio:16/9}
+/* loja */
+.loja{background:var(--verm);color:#fff}
+.loja .tag{color:var(--fita)}
+.loja .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.loja img{border-radius:6px;width:100%}
+.loja .fach{aspect-ratio:4/3.4;object-fit:cover;object-position:50% 25%}
+.loja p{font-size:18px;max-width:40ch}
+/* como pedir */
+.passos{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;counter-reset:p;margin-bottom:30px}
+.passos li{list-style:none;counter-increment:p;border-left:6px solid var(--mag);background:#fff;padding:16px 18px;font-weight:600}
+.passos li:before{content:counter(p)". ";font-family:'Red Rose',serif;color:var(--mag);font-size:22px}
+.end{background:var(--vin);color:var(--creme)}
+.end .wrap{padding-top:44px;padding-bottom:44px}
+.end p{margin:4px 0}.end a{color:var(--fita)}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:5;text-align:center;background:var(--mag);color:#fff;font-weight:800;padding:16px;border-radius:6px;text-decoration:none;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:860px){
+ body{padding-bottom:0}.fixo{display:none}
+ .wrap{padding:96px 40px}
+ .top .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"b b" "t p";column-gap:56px;padding-top:0;padding-bottom:64px;align-items:center}
+ .brand{grid-area:b;padding:22px 0}
+ .top .ph{grid-area:p;margin:0}.top .ph img{aspect-ratio:4/5;border-radius:6px}
+ .top .tx{grid-area:t}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+ .card.larga{grid-column:span 2}.card.larga img{aspect-ratio:16/9}
+ .loja .cols{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:48px}
+ .passos{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style><link rel="stylesheet" href="kit.css"><style>.kx,.kx *{box-sizing:border-box}.kx{position:relative;font-family:Mulish, sans-serif;font-size:16px;line-height:1.55;text-align:left;width:100vw;margin:0 0 0 calc(50% - 50vw);max-width:none;grid-column:1/-1}html,body{overflow-x:clip}
+.kx-b{padding:clamp(68px,9vw,128px) clamp(22px,11.81vw,170px);margin:0}@media(min-width:1500px){.kx-b{padding-left:calc(50vw - 550px);padding-right:calc(50vw - 550px)}}
+.kx h2{font-family:"Red Rose", serif;font-weight:700;font-style:normal;text-transform:none;font-size:clamp(28px,3.06vw,44px);line-height:1.1;margin:0 0 clamp(28px,4vw,52px);padding:0;color:inherit;text-align:left;text-wrap:balance;max-width:none;background:none;border:0}
+.kx p{margin:0;max-width:36em;color:inherit;font-size:inherit;opacity:1;text-align:left}.kx-e{background:rgb(29,12,18);color:rgb(251,243,228)}.kx-m{background:rgb(243,223,168);color:rgb(29,12,18)}.kx-q{background:rgb(251,243,228);color:rgb(29,12,18)}
+.kx-d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(36px,4vw,60px) 32px}.kx figure{margin:0;padding:18px 0 0;border-top:1px solid currentColor;grid-column:span 2}.kx figure:first-child{grid-column:1/-1}.kx-3 figure{grid-column:span 3}.kx-2 figure{grid-column:1/-1}
+.kx blockquote{margin:0;padding:0;border:0;font-family:inherit;font-size:1.12em;line-height:1.45;color:inherit;font-style:normal;background:none}.kx figure:first-child blockquote{font-size:clamp(25px,3.1vw,44px);line-height:1.22;max-width:24em;text-wrap:balance}.kx figcaption{margin-top:14px;font-size:15px;font-weight:600;color:inherit}
+.kx-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}.kx form{background:#fff;color:rgb(24,20,20);padding:clamp(20px,3vw,40px);display:grid;gap:12px;margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:none}
+.kx fieldset{border:0;padding:0;margin:0;min-width:0}.kx legend,.kx .kx-l{font-weight:600;padding:0;font-size:16px;margin:0;display:block;min-height:0;color:inherit}.kx-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
+.kx .kx-o label{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:0;border:1px solid rgb(24,20,20);line-height:1.2;font-size:16px;color:rgb(24,20,20);background:#fff;font-weight:400}.kx .kx-o label:has(:checked){background:rgb(29,12,18);color:rgb(251,243,228);border-color:rgb(29,12,18)}.kx-o label:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.kx input[type=text]{font-family:inherit;border:1px solid rgb(24,20,20);border-radius:0;padding:8px 12px;background:#fff;color:rgb(24,20,20);margin:0}.kx input::placeholder{color:rgb(105,98,98)}.kx [data-msg]{border-left:3px solid rgb(29,12,18);padding-left:14px;min-height:4.7em}
+.kx a.kx-a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;background:rgb(29,12,18);color:rgb(251,243,228);font-weight:600;text-decoration:none;border:0;border-radius:4px;width:100%;text-align:center}
+.kx-q{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(48px,7vw,110px);align-items:start}.kx details{border:0;border-bottom:1px solid currentColor;padding:0;margin:0;background:none}.kx summary{font-weight:600;font-size:1.1em;padding:14px 0;line-height:1.3;color:inherit}.kx details p{padding:0 36px 20px 0}
+.kx table{width:100%;border-collapse:collapse;font-size:inherit;color:inherit}.kx th,.kx td{text-align:left;font-weight:400;padding:12px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit}.kx td{text-align:right}.kx .kx-f{opacity:.72}
+@media(max-width:800px){.kx-m,.kx-q,.kx-d{grid-template-columns:minmax(0,1fr)}.kx figure,.kx figure:first-child{grid-column:1/-1}}</style></head><body>
+<header class="top"><div class="wrap">
+ <div class="brand"><span>Dina Modas</span><span>Sorocaba</span></div>
+ <div class="ph"><img src="img/hero.jpg" width="1142" height="1200" alt="Vestido longo vermelho de alças"></div>
+ <div class="tx">
+  <div class="fita" aria-hidden="true"><b>P</b><b>M</b><b>G</b><b>GG</b><b>+</b></div>
+  <h1>Roupa feminina, masculina e plus size, do P ao plus.</h1>
+  <p>Veja as peças e peça pelo WhatsApp, com a mensagem já pronta.</p>
+  <a class="btn" href="https://wa.me/5515996560923?text=Oi!%20Vim%20pelo%20site%20da%20Dina%20Modas%20e%20quero%20ver%20as%20pe%C3%A7as." >Chamar no WhatsApp</a>
+  <span class="nota">★ 4,8 no Google · 47 avaliações</span>
+ </div>
+</div></header>
+
+<section><div class="wrap">
+ <div class="tag">Vitrine</div><h2>Escolha a peça, a gente confirma tamanho e cor.</h2>
+ <div class="grid">
+  <div class="card"><img src="img/v-red.jpg" width="1190" height="903" loading="lazy" alt="Vestido longo vermelho em camadas"><div class="t"><h3>Vestido longo vermelho</h3><a href="https://wa.me/5515996560923?text=Oi!%20Quero%20saber%20do%20vestido%20longo%20vermelho.">Pedir este</a></div></div>
+  <div class="card"><img src="img/v-pink.jpg" width="1142" height="1200" loading="lazy" alt="Vestido longo pink de um ombro só"><div class="t"><h3>Vestido longo pink</h3><a href="https://wa.me/5515996560923?text=Oi!%20Quero%20saber%20do%20vestido%20longo%20pink.">Pedir este</a></div></div>
+  <div class="card"><img src="img/blusa.jpg" width="720" height="684" loading="lazy" alt="Blusa plus size vermelha com decote V"><div class="t"><h3>Blusa plus vermelha</h3><a href="https://wa.me/5515996560923?text=Oi!%20Quero%20saber%20da%20blusa%20plus%20vermelha.">Pedir este</a></div></div>
+  <div class="card"><img src="img/look.jpg" width="1018" height="911" loading="lazy" alt="Look plus size com camiseta e calça preta"><div class="t"><h3>Camiseta e calça plus</h3><a href="https://wa.me/5515996560923?text=Oi!%20Quero%20saber%20do%20look%20plus%20camiseta%20e%20cal%C3%A7a.">Pedir este</a></div></div>
+  <div class="card larga"><img src="img/masc.jpg" width="910" height="516" loading="lazy" alt="Araras com camisetas e roupas masculinas"><div class="t"><h3>Moda masculina</h3><a href="https://wa.me/5515996560923?text=Oi!%20Quero%20ver%20as%20pe%C3%A7as%20masculinas.">Pedir este</a></div></div>
+ </div>
+</div></section>
+
+<!--kx--><div class="kx"><div class="kx-b kx-e"><h2>Quem já veio conta</h2><div class="kx-d kx-3"><figure data-entra=sobe><blockquote>Sempre que procuro alguma peça, encontro lá!! Perfeita a loja e ótimo atendimento!!</blockquote><figcaption>Adellaine M., no Google</figcaption></figure><figure><blockquote>Excelente loja , ótimos produtos, excelente atendimento e os melhores preços da região</blockquote><figcaption>Tiago F., no Google</figcaption></figure><figure><blockquote>Comprar roupas na Dina modas ,pra mim é maravilhoso, sempre acho oque procuro,atendimento maravilhoso</blockquote><figcaption>Claudia A., no Google</figcaption></figure></div></div><div class="kx-b kx-m"><div><h2>Diga o que você procura</h2><p>Marque o que você quer. A mensagem se escreve sozinha e você só envia.</p></div><form data-pedido="5515996560923" data-oi="Oi! Vim pelo site e quero" data-verbo="ver" data-vazio="ver o que tem na loja" data-fim="Pode me mandar fotos e valores?"><fieldset><legend>O que você quer?</legend><div class="kx-o"><label><input type="checkbox" value="vestido longo vermelho" checked>Vestido longo vermelho</label><label><input type="checkbox" value="vestido longo pink">Vestido longo pink</label><label><input type="checkbox" value="blusa plus vermelha">Blusa plus vermelha</label><label><input type="checkbox" value="camiseta e calça plus">Camiseta e calça plus</label><label><input type="checkbox" value="moda masculina">Moda masculina</label></div></fieldset><label class="kx-l" for="kxd">Algum detalhe? (opcional)</label><input id="kxd" type="text" maxlength="160" placeholder="Tamanho, cor ou ocasião" autocomplete="off"><p class="kx-l">Sua mensagem</p><p data-msg aria-live="polite">Oi! Vim pelo site e quero ver o que tem na loja.</p><a class="kx-a" data-btn data-envia href="https://wa.me/5515996560923?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20ver%20o%20que%20tem%20na%20loja." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div><div class="kx-b kx-q"><div><h2>Antes de vir</h2><div><details open><summary>Como eu compro?</summary><p>Escolha o que você quer aqui no site. O WhatsApp abre com a mensagem pronta e você só envia.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com o que tem no dia.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp: a gente responde para o seu endereço.</p></details><details><summary>Tem o meu tamanho?</summary><p>Diga o seu tamanho na conversa e a gente confere o que tem na loja.</p></details></div></div><div><h2>Horário</h2><table><tbody><tr><th scope="row">Segunda</th><td>10h às 19h</td></tr><tr><th scope="row">Terça</th><td>10h às 19h</td></tr><tr><th scope="row">Quarta</th><td>10h às 19h</td></tr><tr><th scope="row">Quinta</th><td>10h às 19h</td></tr><tr><th scope="row">Sexta</th><td>10h às 19h</td></tr><tr><th scope="row">Sábado</th><td>9h às 17h</td></tr><tr class=kx-f><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table></div></div></div><script>addEventListener("load",function(){var m=document.querySelector(".kx-m"),f=[].filter.call(document.querySelectorAll("a,div"),function(x){return getComputedStyle(x).position=="fixed"&&(/wa\.me/.test(x.href||"")||x.querySelector("a[href*='wa.me']"))});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){f.forEach(function(x){x.style.visibility=e[0].isIntersecting?"hidden":""})}).observe(m)})</script><!--/kx--><section class="loja"><div class="wrap"><div class="cols">
+ <img class="fach" src="img/fachada.jpg" width="738" height="1120" loading="lazy" alt="Fachada da Dina Modas, Roupas e Acessórios">
+ <div><div class="tag">A loja</div><h2>Dina Modas, Roupas e Acessórios.</h2>
+ <p>Araras com peças para ela e para ele, e uma linha plus size. Passe na loja ou chame no WhatsApp.</p><br>
+ <img src="img/loja.jpg" width="1200" height="553" loading="lazy" alt="Interior da loja com araras de roupas"></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="tag">Como pedir</div><h2>Três passos, sem complicação.</h2>
+ <ol class="passos" style="padding:0"><li>Toque em “Pedir este” na peça que gostou.</li><li>A mensagem já sai pronta no seu WhatsApp.</li><li>A gente responde com tamanhos e cores.</li></ol>
+ <a class="btn mag" href="https://wa.me/5515996560923?text=Oi!%20Vim%20pelo%20site%20da%20Dina%20Modas.">Chamar no WhatsApp</a>
+</div></section>
+<footer class="end"><div class="wrap"><p class="rr" style="font-size:22px">Dina Modas</p><p>R. Paes de Linhares, 363 · Vila Fiori · Sorocaba - SP</p><p>WhatsApp <a href="https://wa.me/5515996560923">(15) 99656-0923</a></p></div></footer>
+<a class="fixo" id="fx" href="https://wa.me/5515996560923?text=Oi!%20Vim%20pelo%20site%20da%20Dina%20Modas.">Pedir pelo WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>500),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
